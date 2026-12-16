@@ -1,0 +1,19 @@
+section,tag,qty,description,vendor,part_number,unit,unit_price_usd,ext_price_usd,url
+Process,"B-A, B-B",2,"Adsorbent bed: 304L SS double-ended DOT sample cylinder, 300 cm3, 1/4 in FNPT both ends, 1800 psig",Swagelok,304L-HDF4-300,ea,,,https://products.swagelok.com/en/c/dot-compliant-cylinders/p/304L-HDF4-300
+Process,TK-1,1,"Product buffer tank: 304L SS double-ended DOT sample cylinder, 500 cm3, 1/4 in FNPT both ends, 1800 psig",Swagelok,304L-HDF4-500,ea,,,https://products.swagelok.com/en/c/dot-compliant-cylinders/p/304L-HDF4-500
+Process,"SV-FA, SV-FB, SV-EA, SV-EB, SV-PU, SV-PR",6,"Solenoid valve, 2-way normally closed, 304 SS body, 24 VDC, 1/4 NPT female, Cv 0.21, 145 psi",McMaster-Carr,4639K934,ea,234.67,1408.02,https://www.mcmaster.com/4639K934/
+Process,"CV-A, CV-B",2,"Check valve, 316 SS, Yor-Lok 1/4 in tube both ends, 0.33 psi cracking",McMaster-Carr,45385K54,ea,98.11,196.22,https://www.mcmaster.com/45385K54/
+Process,"NV-PU, NV-PR",2,"Needle (flow-adjustment) valve, 316 SS, Yor-Lok 1/4 in tube both ends, Cv 0.37",McMaster-Carr,45585K86,ea,93.08,186.16,https://www.mcmaster.com/45585K86/
+Process,PR-1,1,"Pressure regulator, panel mount, 316 SS, 1/4 NPT female, 0-250 psi outlet, 3500 psi inlet",McMaster-Carr,8166T43,ea,628.36,628.36,https://www.mcmaster.com/8166T43/
+Process,PR-1 spare ports,2,"Hex-head plug, 316 SS, 1/4 NPT male, 8000 psi",McMaster-Carr,48805K28,ea,11.07,22.14,https://www.mcmaster.com/48805K28/
+Process,-,20,"Male connector, 316 SS Yor-Lok, 1/4 in tube x 1/4 NPT male (Swagelok SS-400-1-4 compatible)",McMaster-Carr,5182K111,ea,15.58,311.60,https://www.mcmaster.com/5182K111/
+Process,"TEE BA, BB, TA, TB, F, E, P",7,"Union tee, 316 SS Yor-Lok, 1/4 in tube (Swagelok SS-400-3 compatible)",McMaster-Carr,5182K434,ea,41.43,290.01,https://www.mcmaster.com/5182K434/
+Process,T01-T26,1,"Tubing, seamless 316 SS, 1/4 in OD x 0.035 in wall, soft (bendable); ~67 in cut total, buy 8 ft",McMaster-Carr,89785K804,length,,,https://www.mcmaster.com/89785K804/
+Frame,-,2,"T-slotted framing rail, 1 in x 1 in single 4-slot, 4 ft (cut: 16.5 + 15 + 8 + 8 in from each)",McMaster-Carr,47065T101,4 ft,25.07,50.14,https://www.mcmaster.com/47065T101/
+Frame,-,16,"Corner bracket, 1 in long, for 1 in rail",McMaster-Carr,47065T236,ea,7.90,126.40,https://www.mcmaster.com/47065T236/
+Frame,-,11,"End-feed T-nut + flanged button head screw, 1/4-20, for 1 in rail (pack of 4) - 32 for brackets + 12 for printed parts",McMaster-Carr,47065T142,pack of 4,3.73,41.03,https://www.mcmaster.com/47065T142/
+Frame,-,1,"Hook-and-loop strap, 1/2 in wide x 13 in (pack of 10); join two per cylinder saddle",McMaster-Carr,6605K24,pack of 10,14.08,14.08,https://www.mcmaster.com/6605K24/
+Frame (printed),SADDLE,2,3D-printed 3-cylinder saddle (printed-parts/PRINT_CYL_SADDLE.stl),Print,-,ea,,,
+Frame (printed),REG BRACKET,1,3D-printed regulator panel bracket (printed-parts/PRINT_REG_PANEL_BRACKET.stl),Print,-,ea,,,
+Frame (printed),BENCH TAB,4,3D-printed bench mounting tab (printed-parts/PRINT_BENCH_TAB.stl),Print,-,ea,,,
+Frame,-,4,"Bench screws, #10 wood screw or 3/16 in bolt (only if bolting to a bench)",Any,-,ea,,,
